@@ -20,3 +20,5 @@ If you use this code, please cite:
 Durgonics, T., & Beeck, S. S. (2026),
 *A unified Jones–Stokes electromagnetic framework for GNSS scintillation*,
 Radio Science, submitted.
+
+[![DOI](https://zenodo.org/badge/1126259163.svg)](https://doi.org/10.5281/zenodo.19760408)
